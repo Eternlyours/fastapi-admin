@@ -16,7 +16,6 @@ class User(Base):
     )
 
     role: Mapped["Role | None"] = relationship(back_populates="users")
-    posts: Mapped[list["Post"]] = relationship(back_populates="author")
 
     def __repr__(self) -> str:
         return f"User(id={self.id}, username={self.username!r}, role_id={self.role_id!r})"
