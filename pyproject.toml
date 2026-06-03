@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "fastapi-admin"
+version = "0.1.0"
+description = "Разрабатываемая административная универсальная панель для FastAPI предназначена для удобного управления данными веб-приложения через единый интерфейс. Панель позволяет работать с основными сущностями системы, выполнять операции создания, просмотра, редактирования и удаления записей, а также настраивать доступ пользователей в зависимости от их ролей. Решение ориентировано на быструю интеграцию с backend-приложениями FastAPI и может использоваться как базовый инструмент администрирования для различных проектов."
+authors = ["Eternlyours"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = {extras = ["standard"], version = "^0.136.3"}
+uvicorn = "^0.48.0"
+sqlalchemy = "^2.0.50"
+pydantic-settings = "^2.14.1"
+alembic = "^1.18.4"
+asyncpg = "^0.31.0"
+psycopg2-binary = "^2.9.12"
+black = "^26.5.1"
+pwdlib = {extras = ["argon2"], version = "^0.3.0"}
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
